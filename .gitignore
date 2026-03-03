@@ -1,0 +1,7 @@
+node_modules/
+android/
+.vercel/
+*.apk
+*.aab
+check_wasm*.py
+gen_icons.py

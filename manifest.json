@@ -1,0 +1,27 @@
+{
+  "name": "나의 얼굴 속 신앙의 사도 찾기",
+  "short_name": "세례명 추천",
+  "description": "얼굴 비율 분석을 통해 당신의 기질에 어울리는 성인과 세례명을 추천합니다.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdfdfd",
+  "theme_color": "#1a4d8c",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "utilities"],
+  "screenshots": []
+}

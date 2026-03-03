@@ -1,0 +1,8 @@
+android/
+node_modules/
+www/
+*.py
+*.md
+package-lock.json
+capacitor.config.json
+gen_icons.py

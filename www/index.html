@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Catholic Face Analysis - Booth Edition</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- MediaPipe Vision Library (Auto-downloaded to vendor) -->
+    <script src="js/vendor/vision_bundle.js"></script>
+    <!-- QRCode (Auto-downloaded to vendor) -->
+    <script src="js/vendor/qrcode.min.js"></script>
+</head>
+
+<body class="state-idle">
+    <div id="app" class="container">
+
+        <!-- 1. IDLE SCREEN -->
+        <section id="section-idle" class="screen">
+            <div class="top-brand">
+                <div class="church-logo">✝️</div>
+                <h1>나의 얼굴 속<br>신앙의 사도 찾기</h1>
+                <p>얼굴 비율 분석을 통해 당신의 기질에 어울리는<br>성인과 성경 말씀, 세례명을 추천합니다.</p>
+            </div>
+            <div class="bottom-action">
+                <button id="btn-start" class="btn btn-main">분석 시작하기</button>
+            </div>
+        </section>
+
+        <!-- 2. CAMERA SCREEN -->
+        <section id="section-camera" class="screen">
+            <div class="camera-stage">
+                <video id="webcam" autoplay playsinline></video>
+                <canvas id="output_canvas"></canvas>
+                <div class="face-guide">
+                    <div class="guide-oval"></div>
+                    <p>원을 얼굴에 맞춰주세요</p>
+                </div>
+            </div>
+            <div class="camera-footer">
+                <button id="btn-capture" class="btn-shutter">
+                    <div class="shutter-inner"></div>
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. PREVIEW SCREEN -->
+        <section id="section-preview" class="screen">
+            <div class="preview-stage">
+                <img id="captured-image" src="" alt="Capture">
+            </div>
+            <div class="preview-footer">
+                <button id="btn-retake" class="btn btn-sub">다시 촬영</button>
+                <button id="btn-analyze" class="btn btn-main">이 사진으로 분석</button>
+            </div>
+        </section>
+
+        <!-- 4. ANALYZING SCREEN (Loading) -->
+        <section id="section-analyzing" class="screen">
+            <div class="loading-stage">
+                <div class="ai-brain-icon">🧬</div>
+                <h2>AI가 얼굴 특징점을<br>정밀 분석하고 있습니다</h2>
+                <div class="progress-track">
+                    <div id="progress-bar" class="progress-fill"></div>
+                </div>
+                <p>잠시만 기다려 주세요...</p>
+            </div>
+        </section>
+
+        <!-- 5. RESULT SCREEN -->
+        <section id="section-result" class="screen">
+            <div class="result-scrollbox">
+                <div class="result-header">
+                    <div class="user-photo-wrap">
+                        <img id="result-photo" src="" alt="Result">
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="trait-tag" id="result-type-name">온화한 포용력</div>
+                    <p id="result-type-meaning" class="trait-desc">부드러운 턱선과 온화한 눈매를 가진 당신...</p>
+
+                    <div class="divider"></div>
+
+                    <div class="recommend-grid">
+                        <div class="recom-item">
+                            <span class="label">추천 세례명</span>
+                            <div id="result-saint" class="value">남: 프란치스코<br>여: 데레사</div>
+                        </div>
+                    </div>
+
+                    <div class="verse-box">
+                        <span class="label">오늘의 성경 말씀</span>
+                        <p id="result-verse">"사랑은 참아줍니다. 사랑은 친절합니다." (1코린 13,4)</p>
+                    </div>
+
+                    <div class="qr-box">
+                        <div id="qrcode"></div>
+                        <p class="qr-notice">QR 코드를 스캔하여<br>추천 결과와 말씀을 간직하세요</p>
+                    </div>
+                </div>
+            </div>
+            <div class="result-footer">
+                <button id="btn-exit" class="btn btn-main">처음으로 돌아가기</button>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Core Scripts -->
+    <script src="js/state-machine.js"></script>
+    <script src="js/face-logic.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

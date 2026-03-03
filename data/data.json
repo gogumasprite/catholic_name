@@ -1,0 +1,44 @@
+{
+    "physiognomy_results": [
+        {
+            "id": "type_wood",
+            "trait": "온화함과 포용력",
+            "male_name": "프란치스코 (Franciscus)",
+            "female_name": "데레사 (Teresia)",
+            "bible_verse": "사랑은 참아줍니다. 사랑은 친절합니다. (1코린 13,4)",
+            "description": "눈매가 부드럽고 턱선이 유려하여 주변에 평안을 주는 관상입니다. 타인의 마음을 잘 헤아리는 따뜻한 에너지를 가졌습니다."
+        },
+        {
+            "id": "type_fire",
+            "trait": "열정과 에너지",
+            "male_name": "바오로 (Paulus)",
+            "female_name": "루치아 (Lucia)",
+            "bible_verse": "기뻐하는 이들과 함께 기뻐하고 우는 이들과 함께 우십시오. (로마 12,15)",
+            "description": "이목구비가 뚜렷하고 시선에 힘이 있는 관상입니다. 무리를 이끄는 리더십이 뛰어나며, 목표를 향한 추진력이 남다릅니다."
+        },
+        {
+            "id": "type_earth",
+            "trait": "순수함과 성실함",
+            "male_name": "요한 (Ioannes)",
+            "female_name": "아녜스 (Agnes)",
+            "bible_verse": "마음이 깨끗한 사람들은 행복하다. 그들은 하느님을 볼 것이다. (마태 5,8)",
+            "description": "맑은 눈망울과 균형 잡힌 인상을 가진 관상입니다. 겉과 속이 다르지 않으며, 한 번 맺은 인연을 진중하게 대하는 뚝심이 있습니다."
+        },
+        {
+            "id": "type_metal",
+            "trait": "강직함과 결단력",
+            "male_name": "미카엘 (Michael)",
+            "female_name": "가브리엘라 (Gabriela)",
+            "bible_verse": "두려워하지 마라. 내가 너와 함께 있다. (이사 41,10)",
+            "description": "눈썹이 짙고 선이 굵어 흔들림 없는 강직한 관상입니다. 불의에 타협하지 않고 옳은 길을 묵묵히 걸어가는 단단함이 돋보입니다."
+        },
+        {
+            "id": "type_water",
+            "trait": "지혜와 통찰력",
+            "male_name": "토마스 (Thomas)",
+            "female_name": "카타리나 (Catharina)",
+            "bible_verse": "지혜를 얻는 것이 금을 얻는 것보다 낫고, 명철을 얻는 것이 은을 얻는 것보다 낫다. (잠언 16,16)",
+            "description": "미간이 적당히 넓고 사색적인 눈빛을 가진 관상입니다. 상황을 객관적으로 분석하고 본질을 꿰뚫어 보는 통찰력이 뛰어납니다."
+        }
+    ]
+}
